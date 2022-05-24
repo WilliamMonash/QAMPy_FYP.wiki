@@ -1,4 +1,4 @@
-# ** QAMpy Installation**
+#  QAMpy Installation
 ## Python/Visual Basic Installation
 1.	Install Visual Studio Basic, 2017 or later from https://visualstudio.microsoft.com/vs/	
 a.	When installing, make sure that python development and desktop development for c++ packages are ticked.
